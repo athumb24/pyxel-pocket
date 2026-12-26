@@ -11,7 +11,7 @@ Public Beta 2 · v0.4.0-beta.2 · Android 8.0+ · 28.7 MB<br>
 
 <p align="center">
   <img src="gallery.png" width="800" alt="PYXEL POCKET showing 30 Seconds of Daylight, Cursed Caverns, Laser Jetman and Mega Wing"><br>
-  <sub>Four of the seven official Pyxel samples in PYXEL POCKET (RC1 screenshot, current layout differs)</sub>
+  <sub>Four of the seven official Pyxel samples in PYXEL POCKET (development screenshot, current layout differs)</sub>
 </p>
 
 ---
@@ -48,7 +48,7 @@ Use touch or physical controls where supported. Open the Quick Menu to adjust th
 
 ## Before you play
 
-- **Keep your saves.** RC1 and the public beta have separate storage. Saves are not imported automatically. Keep RC1 until you have backed up your progress. If an update fails, do not uninstall or clear app data.
+- **Keep your saves.** Install the new APK over the existing app. Uninstalling the app or clearing its data may erase your saves. If the update fails, keep the app installed and contact support with the error message.
 - Web games require an internet connection. Controls, audio and performance vary by game. If the downloaded version of DOTAN fails with a Mat4 error, try its web version.
 - Public Beta 2 has not yet been tested on AYN Thor or Retroid Duo Lite. The Samples heading may wrap on small screens.
 
