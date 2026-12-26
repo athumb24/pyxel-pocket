@@ -1,5 +1,4 @@
-<p align="center"><img src="logo.png" width="104" alt="PYXEL POCKET"></p>
-<h1 align="center">PYXEL POCKET</h1>
+<p align="center"><img src="handheld.png" width="900" alt="PYXEL POCKET — 携帯ゲーム機のイメージイラスト"></p>
 <p align="center"><a href="README.md">English</a> · <strong>日本語</strong></p>
 
 <p align="center"><strong>携帯ゲーム機で、Pyxelの作品をもっと身近に。</strong><br>
@@ -16,6 +15,17 @@ AndroidでPyxelのゲームを探して、集めて、遊べる非公式アプ�
 ---
 
 休憩中に見つけたゲームをライブラリに登録して、帰りの電車でもうひと遊び。非営利で運営し、完全無料・広告なし・アプリ内課金なしでお使いいただけます。
+
+## 次はどの作品で遊ぶ？
+
+<p align="center">
+<img width="32%" src="https://raw.githubusercontent.com/kitao/pyxel/5d8e7b4f37c106684c1e91692772569a32a5e3d4/python/tests/references/apps/megaball_f90.png" alt="Megaball">
+<img width="32%" src="https://raw.githubusercontent.com/kitao/pyxel/5d8e7b4f37c106684c1e91692772569a32a5e3d4/python/tests/references/apps/space_rescue_f60.png" alt="Space Rescue">
+<img width="32%" src="https://raw.githubusercontent.com/kitao/pyxel/5d8e7b4f37c106684c1e91692772569a32a5e3d4/python/tests/references/apps/vortexion_f200.png" alt="Vortexion">
+<br><sub>Megaball · Space Rescue · Vortexion</sub>
+</p>
+
+上の3作品も「公式サンプル」から選べます。ゲーム画面は[Pyxel公式リポジトリ](https://github.com/kitao/pyxel)より。冒頭の携帯ゲーム機はイメージイラストです。
 
 ## 公開ベータ版 2 の変更点
 

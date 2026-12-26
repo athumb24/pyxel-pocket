@@ -1,8 +1,7 @@
-<p align="center"><img src="logo.png" width="104" alt="PYXEL POCKET"></p>
-<h1 align="center">PYXEL POCKET</h1>
+<p align="center"><img src="handheld.png" width="900" alt="PYXEL POCKET — Android handheld illustration"></p>
 <p align="center"><strong>English</strong> · <a href="README.ja.md">日本語</a></p>
 
-<p align="center"><strong>Discover. Collect. Play.</strong><br>
+<p align="center"><strong>PYXEL POCKET</strong><br>
 An unofficial Android frontend for Pyxel games.<br>
 by athumb24</p>
 
@@ -20,6 +19,17 @@ Public Beta 2 · v0.4.0-beta.2 · Android 8.0+ · 28.7 MB<br>
 Take your favorite Pyxel games with you. Find a game on your Android handheld, add it to your library and come back for another round on the ride home.
 
 **Free, non-commercial and ad-free. No in-app purchases.** The interface is available in English and Japanese. Games keep their original language.
+
+## What will you play next?
+
+<p align="center">
+<img width="32%" src="https://raw.githubusercontent.com/kitao/pyxel/5d8e7b4f37c106684c1e91692772569a32a5e3d4/python/tests/references/apps/megaball_f90.png" alt="Megaball">
+<img width="32%" src="https://raw.githubusercontent.com/kitao/pyxel/5d8e7b4f37c106684c1e91692772569a32a5e3d4/python/tests/references/apps/space_rescue_f60.png" alt="Space Rescue">
+<img width="32%" src="https://raw.githubusercontent.com/kitao/pyxel/5d8e7b4f37c106684c1e91692772569a32a5e3d4/python/tests/references/apps/vortexion_f200.png" alt="Vortexion">
+<br><sub>Megaball · Space Rescue · Vortexion</sub>
+</p>
+
+Find these three games in **Samples**. Screenshots from the [Pyxel repository](https://github.com/kitao/pyxel). The handheld at the top is an illustration.
 
 ## What’s new in Public Beta 2
 
