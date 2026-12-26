@@ -8,6 +8,11 @@ by athumb24</p>
 Public Beta 1 · v0.4.0-beta.1 · Android 8.0+ · 28.7 MB<br>
 <a href="https://github.com/athumb24/pyxel-pocket/releases/tag/v0.4.0-beta.1">Release notes &amp; SHA-256</a> · <a href="https://github.com/athumb24/pyxel-pocket/releases">All releases</a> · <a href="#日本語">日本語</a></p>
 
+<p align="center">
+  <img src="samples.png" width="800" alt="PYXEL POCKET showing 30 Seconds of Daylight, Cursed Caverns, Laser Jetman and Mega Wing"><br>
+  <sub>Four of the seven official Pyxel samples in PYXEL POCKET · 公式サンプル全7作品のうち4作品を表示</sub>
+</p>
+
 ---
 
 Take your favorite Pyxel games with you. Find a game on your Android handheld, add it to your library and come back for another round on the ride home.
