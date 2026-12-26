@@ -5,9 +5,9 @@
 AndroidでPyxelのゲームを探して、集めて、遊べる非公式アプリ<br>
 開発・運営　athumb24</p>
 
-<p align="center"><strong><a href="https://github.com/athumb24/pyxel-pocket/releases/download/v0.4.0-beta.2/PYXEL-POCKET-v0.4.0-beta.2.apk">Android版をダウンロード</a></strong><br>
-公開ベータ版 2 · v0.4.0-beta.2 · Android 8.0以上 · 28.7 MB<br>
-<a href="https://github.com/athumb24/pyxel-pocket/releases/tag/v0.4.0-beta.2#日本語">配布情報・SHA-256</a> · <a href="https://github.com/athumb24/pyxel-pocket/releases">リリース一覧</a></p>
+<p align="center"><strong><a href="https://github.com/athumb24/pyxel-pocket/releases/download/v0.4.0-beta.3/PYXEL-POCKET-v0.4.0-beta.3.apk">Android版をダウンロード</a></strong><br>
+公開ベータ版 3 · v0.4.0-beta.3 · Android 8.0以上 · 28.7 MB<br>
+<a href="https://github.com/athumb24/pyxel-pocket/releases/tag/v0.4.0-beta.3#日本語">配布情報・SHA-256</a> · <a href="https://github.com/athumb24/pyxel-pocket/releases">リリース一覧</a></p>
 
 <p align="center"><img src="gallery-ja.png" width="800" alt="公式サンプルのゲームが横に4作品並ぶ画面"><br>
 <sub>公式サンプル全7作品のうち4作品（開発時の画面。現行版とは表示が一部異なります）</sub></p>
@@ -27,16 +27,17 @@ AndroidでPyxelのゲームを探して、集めて、遊べる非公式アプ�
 
 上の3作品も「公式サンプル」から選べます。ゲーム画面は[Pyxel公式リポジトリ](https://github.com/kitao/pyxel)より。冒頭の携帯ゲーム機はイメージイラストです。
 
-## 公開ベータ版 2 の変更点
+## 公開ベータ版 3 の変更点
 
-- 初期のドット絵ロゴを復元し、タイトルの配色を合わせました。空のライブラリから「公式サンプル」を選ぶと、全7作品の一覧が直接開きます。
-- ゲームカードの操作ボタンとページ送りをコンパクトにしました。別の起動方法や配布元へのリンクは「…」から選べます。
-- Web版のクイックメニューで現在の設定を確認してから変更できます。画面サイズと描画品質は作品のURLごとに保存されます。
-- **PICO MUSOU限定の試験機能**として、端末を横に持ったまま「画面サイズ」→「縦」で縦長表示を試せます。「自動」で元に戻せます。
+- **公式サンプルをまとめて登録**　「全てDL」で未登録の作品を配布元から順番に取得できます。途中で停止したり、失敗した作品だけ再試行したりできます。
+- **ゲームの選び方**　カード上で「DL版」「Web版」と登録状態を確認できます。星を付けた作品は「お気に入り」で絞り込めます。
+- **Web版の操作と表示**　物理ボタン設定の「▽」からABXYの割り当てを変更・保存できます。横持ちで縦長のゲームを遊ぶには「画面サイズ」→「縦」を選びます。「自動」で元に戻せます。
+
+AYN Thorで「バラバラロボファイト」のタイトル画面に1回のタップで進めること、ABXYの設定変更と保存、ほかの縦画面作品の表示を確認しました。表示や操作には作品によって一部制限が残ります。
 
 ## まずは公式サンプルで遊んでみよう
 
-1. [Android版APKをダウンロード](https://github.com/athumb24/pyxel-pocket/releases/download/v0.4.0-beta.2/PYXEL-POCKET-v0.4.0-beta.2.apk)してインストールします。Android 8.0以上に対応しています。[配布情報・SHA-256](https://github.com/athumb24/pyxel-pocket/releases/tag/v0.4.0-beta.2)
+1. [Android版APKをダウンロード](https://github.com/athumb24/pyxel-pocket/releases/download/v0.4.0-beta.3/PYXEL-POCKET-v0.4.0-beta.3.apk)してインストールします。Android 8.0以上に対応しています。[配布情報・SHA-256](https://github.com/athumb24/pyxel-pocket/releases/tag/v0.4.0-beta.3)
 2. 「ゲームを探す」→「公式サンプル」から作品を選び、「登録して遊ぶ」を押すと、配布元から直接ダウンロードします。
 3. 次回は「ライブラリ」から起動できます。「ゲームを探す」では作品名や作者名でも検索できます。Web版や作者の投稿を開く項目もあります。
 
@@ -46,7 +47,7 @@ AndroidでPyxelのゲームを探して、集めて、遊べる非公式アプ�
 
 - **セーブデータについて**　更新時はアプリを残したまま、新しいAPKを上書きインストールしてください。アンインストールやデータの消去により、セーブデータが失われる場合があります。更新できない場合は、アプリを残したままエラー内容を添えてお問い合わせください。
 - Web版には通信が必要です。操作・音声・動作速度は作品により異なります。DOTANのダウンロード版でMat4エラーが出た場合はWeb版をお試しください。
-- 公開ベータ版 2 はAYN Thor・Retroid Duo Liteでの実機確認前です。小さな画面では公式サンプルの見出しが折り返すことがあります。
+- Retroid Duo Liteは未検証です。小さな画面では公式サンプルの見出しが折り返すことがあります。
 
 ## お問い合わせ・掲載取り下げ
 

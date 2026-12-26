@@ -5,9 +5,9 @@
 An unofficial Android frontend for Pyxel games.<br>
 by athumb24</p>
 
-<p align="center"><strong><a href="https://github.com/athumb24/pyxel-pocket/releases/download/v0.4.0-beta.2/PYXEL-POCKET-v0.4.0-beta.2.apk">Download APK</a></strong><br>
-Public Beta 2 · v0.4.0-beta.2 · Android 8.0+ · 28.7 MB<br>
-<a href="https://github.com/athumb24/pyxel-pocket/releases/tag/v0.4.0-beta.2">Release notes &amp; SHA-256</a> · <a href="https://github.com/athumb24/pyxel-pocket/releases">All releases</a></p>
+<p align="center"><strong><a href="https://github.com/athumb24/pyxel-pocket/releases/download/v0.4.0-beta.3/PYXEL-POCKET-v0.4.0-beta.3.apk">Download APK</a></strong><br>
+Public Beta 3 · v0.4.0-beta.3 · Android 8.0+ · 28.7 MB<br>
+<a href="https://github.com/athumb24/pyxel-pocket/releases/tag/v0.4.0-beta.3">Release notes &amp; SHA-256</a> · <a href="https://github.com/athumb24/pyxel-pocket/releases">All releases</a></p>
 
 <p align="center">
   <img src="gallery.png" width="800" alt="PYXEL POCKET showing 30 Seconds of Daylight, Cursed Caverns, Laser Jetman and Mega Wing"><br>
@@ -31,16 +31,17 @@ Take your favorite Pyxel games with you. Find a game on your Android handheld, a
 
 Find these three games in **Samples**. Screenshots from the [Pyxel repository](https://github.com/kitao/pyxel). The handheld at the top is an illustration.
 
-## What’s new in Public Beta 2
+## What’s new in Public Beta 3
 
-- The original pixel logo is back, with matching title colors. Open **Samples** from an empty library to see all seven official games.
-- Game cards and page controls take up less space. Select **…** for alternative launch options and source links.
-- The Web Quick Menu shows your current settings before you apply changes. It remembers display size and quality for each game URL.
-- **Experimental, PICO MUSOU only:** Try **Display size → Portrait** while holding your device horizontally. Select **Auto** to reset.
+- **Download All** adds the official samples missing from your library directly from their source. Stop the queue or retry failed downloads.
+- **Game cards** show download and web options alongside registration status. Use **Favorites** to find starred games.
+- **Web controls and display** let you change and save ABXY mappings using ▽ in the physical button settings. To play portrait games while holding your device horizontally, choose **Display size → Portrait**. Select **Auto** to reset.
+
+On AYN Thor, we verified that one tap reaches the title screen in the web version of game #237, that ABXY mappings can be changed and saved, and that other tested portrait games display upright while holding the device horizontally. Some display and control limitations remain, depending on the game.
 
 ## Your first game
 
-1. Install the [Android APK](https://github.com/athumb24/pyxel-pocket/releases/download/v0.4.0-beta.2/PYXEL-POCKET-v0.4.0-beta.2.apk). If you prefer to verify it first, compare its SHA-256 with the [published checksum](https://github.com/athumb24/pyxel-pocket/releases/download/v0.4.0-beta.2/SHA256SUMS.txt).
+1. Install the [Android APK](https://github.com/athumb24/pyxel-pocket/releases/download/v0.4.0-beta.3/PYXEL-POCKET-v0.4.0-beta.3.apk). If you prefer to verify it first, compare its SHA-256 with the [published checksum](https://github.com/athumb24/pyxel-pocket/releases/download/v0.4.0-beta.3/SHA256SUMS.txt).
 2. Open **Find Games → Samples**. Pick a title and choose **Add & Play**. The game downloads from its original source.
 3. Open **Library** to play again. To discover more games, search by title or creator in **Find Games**. Some listings open a web game or the creator’s post.
 
@@ -50,7 +51,7 @@ Use touch or physical controls where supported. Open the Quick Menu to adjust th
 
 - **Keep your saves.** Install the new APK over the existing app. Uninstalling the app or clearing its data may erase your saves. If the update fails, keep the app installed and contact support with the error message.
 - Web games require an internet connection. Controls, audio and performance vary by game. If the downloaded version of DOTAN fails with a Mat4 error, try its web version.
-- Public Beta 2 has not yet been tested on AYN Thor or Retroid Duo Lite. The Samples heading may wrap on small screens.
+- Retroid Duo Lite has not been tested. The Samples heading may wrap on small screens.
 
 ## Support and credits
 
