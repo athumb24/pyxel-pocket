@@ -35,9 +35,10 @@ Find these three games in **Samples**. Screenshots from the [Pyxel repository](h
 
 - **Arrange your library.** Clear the search and turn off the Favorites filter. Hold a card for half a second, drag it to a new position and release it to save the order.
 - **Quick menu.** Web and downloaded games now share icons for common actions, with more readable labels. We also improved physical button input after swapping X and Y in web games.
-- **Game compatibility.** Selected downloads automatically switch between Pyxel 3.0.5 and 2.x. Compatibility depends on the game and its version.
+- **Game compatibility.** Selected downloaded game packages automatically use Pyxel 3.0.5 alongside the existing 2.x runtimes. Compatibility depends on the exact game package and version.
+- **Save restoration.** Backup ZIP validation has been strengthened before saved data is restored.
 
-You can update directly from Public Beta 3. Install the new APK over the existing app without uninstalling it.
+You can update directly from Public Beta 3 (direct updating and startup were checked on an Android 14 emulator). Back up important saves, then install the new APK over the existing app without uninstalling it.
 
 ## Your first game
 
@@ -51,7 +52,11 @@ Use touch or physical controls where supported. Open the Quick Menu to adjust th
 
 - **Keep your saves.** Install the new APK over the existing app. Uninstalling the app or clearing its data may erase your saves. If the update fails, keep the app installed and contact support with the error message.
 - Web games require an internet connection. Controls, audio and performance vary by game. If the downloaded version of DOTAN fails with a Mat4 error, try its web version.
-- Retroid Duo Lite has not been tested. The Samples heading may wrap on small screens.
+- Android 8.0 is the minimum requirement, not a guarantee of compatibility with every device or game. Internal builds were tested on AYN Thor (Android 13); final device-specific checks on this public APK are still pending. Retroid Duo Lite has not been tested. The Samples heading may wrap on small screens.
+
+## Optional: Update tracking with Obtainium
+
+Use the [public repository URL](https://github.com/athumb24/pyxel-pocket) as the app source, not an individual release tag. End-to-end Obtainium updating has not yet been verified. If you already have a newer internal test build installed, do not install an older public APK over it. The manual APK update method above remains available.
 
 ## Support and credits
 
