@@ -9,7 +9,7 @@
 
 Take your favorite Pyxel games with you. Discover new titles, build a personal library and play on your Android handheld with touch or physical controls where supported.
 
-[Features](#discover-collect-play) · [Getting started](#getting-started) · [What's new](#whats-new-in-public-beta-4) · [Compatibility](#compatibility--known-limitations)
+[Features](#discover-collect-play) · [Getting started](#getting-started) · [What's new](#whats-new-in-public-beta-4) · [Compatibility](#compatibility--known-limitations) · [Press kit](#media--support)
 
 ## Discover. Collect. Play.
 
@@ -25,12 +25,12 @@ Add games to your library, mark favorites and return to titles you enjoy. In Pub
 
 ### Play — designed for Android handhelds
 
-<p align="center"><a href="menu.png"><img src="menu.png" width="280" alt="Web game quick menu with resume, display and input options"></a> <a href="buttons.png"><img src="buttons.png" width="280" alt="Per-game physical controller button mapping"></a><br><sub>Quick Menu (left) · Physical button settings (right). English development screenshots; current labels, icons and layout may differ. Select an image to enlarge.</sub></p>
-
 - **Quick Menu:** resume play and adjust display orientation, on-screen controls or other available game options.
 - **Physical controller:** use buttons and directional inputs on supported titles; configure bindings per game.
 - **Display:** adjust game presentation to suit the screen where supported.
 - **Save management:** back up and restore supported save data; preserve important backups before updating.
+
+[Quick Menu screenshot](menu.png) · [Physical button settings screenshot](buttons.png) (English development screenshots; current labels and layout may differ.)
 
 ## What will you play next?
 
@@ -46,8 +46,6 @@ Find these titles in **Samples**. The handheld at the top is an illustration, no
 4. **Play:** select **Add & Play** to download from the original source. Open **Library** to play again.
 
 The app interface supports **English and Japanese** (select a language in Settings). Games keep their original language.
-
-<p align="center"><a href="settings.png"><img src="settings.png" width="300" alt="Language selection and settings screen"></a><br><sub>Settings · Japanese development screenshot.</sub></p>
 
 ### Updating an existing installation
 
@@ -82,7 +80,9 @@ An owner-reported Obtainium update to Public Beta 4 succeeded on AYN Thor. This 
 
 <p align="center"><img src="logo.png" width="88" alt="PYXEL POCKET app icon"></p>
 
-**For media:** [Key visual](handheld.png) · [App icon](logo.png) · [English gallery](gallery.png) · [Japanese gallery](gallery-ja.png) · [Quick Menu](menu.png) · [Controller settings](buttons.png). The key visual is illustrative; the UI images are development screenshots. Credit PYXEL POCKET / athumb24 and the respective game creators. Contact us for press materials or clarification on image use; no separate rights to third-party game artwork are granted.
+**[Download the Public Beta 4 press kit (ZIP)](https://github.com/athumb24/pyxel-pocket/raw/refs/heads/main/PYXEL-POCKET-Press-Kit-Beta4.zip)** — Japanese and English editorial copy, product fact sheet, image credits and three previously published visuals. No APK or game package is included.
+
+**Individual images:** [Key visual](handheld.png) · [App icon](logo.png) · [English gallery](gallery.png) · [Quick Menu](menu.png) · [Controller settings](buttons.png). The key visual is illustrative; the UI images are development screenshots. Credit PYXEL POCKET / athumb24 and the respective game creators. Contact us for additional press materials or clarification on image use; no separate rights to third-party game artwork are granted.
 
 **Contact:** [athumb24.support@gmail.com](mailto:athumb24.support@gmail.com)
 
